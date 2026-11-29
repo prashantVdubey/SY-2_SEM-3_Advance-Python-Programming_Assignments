@@ -1,163 +1,153 @@
-# 🚀 SY-2 SEM-3 Advance Python Programming Assignments
+# 🐍 Advanced Python Programming — Semester 3
 
-> A collection of **Advance Python Programming assignments, practicals, and implementations** completed during Semester 3 of my **B.Tech Computer Science & Engineering** course at **MIT ADT University, Pune**.
+<p align="center">
+  <b>A collection of Python assignments, practical implementations, and programming concepts developed during Semester 3.</b>
+</p>
 
-This repository contains practical implementations of Python programming concepts ranging from **functions and decorators to Object-Oriented Programming, design patterns, dynamic programming, and algorithmic problem solving**.
-
-The repository is continuously updated as new assignments and practicals are completed.
-
----
-
-## 📖 About This Repository
-
-This repository serves as a record of my learning and practical work in **Advance Python Programming**.
-
-The programs are designed to strengthen:
-
-* Python programming fundamentals
-* Object-Oriented Programming
-* Problem-solving and algorithmic thinking
-* Decorators and higher-order functions
-* Exception handling and input validation
-* Dynamic Programming
-* Design Patterns
-* Recursion and optimization techniques
-* Real-world application development using Python
-
-Each program focuses on a specific programming concept and demonstrates its practical implementation.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Semester-3-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/University-MIT%20ADT-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" />
+</p>
 
 ---
 
-## 📚 Programs & Assignments
+## 📌 About the Repository
 
-| #  | Program                                         | Concepts / Topics                                       |
-| -- | ----------------------------------------------- | ------------------------------------------------------- |
-| 1  | **Functions.py**                                | Functions, arguments, return values                     |
-| 2  | **Report Generator.py**                         | Classes, objects, report generation                     |
-| 3  | **Library Management System.py**                | OOP, classes, objects, inheritance, composition         |
-| 4  | **Login Authentication.py**                     | Authentication, validation, dictionaries                |
-| 5  | **Function Call Logger.py**                     | Decorators, wrapper functions, logging                  |
-| 6  | **Input Validation.py**                         | Decorators, validation, exception handling              |
-| 7  | **Function Call Counter.py**                    | Decorators, function execution tracking                 |
-| 8  | **Factory Pattern Using FruitFactory.py**       | Factory Design Pattern, abstraction, polymorphism       |
-| 9  | **Singleton Pattern Using a Printer Class.py**  | Singleton Design Pattern, shared instance               |
-| 10 | **Observer Pattern Using Weather Station.py**   | Observer Design Pattern, notifications                  |
-| 11 | **Payment Processing System.py**                | OOP, polymorphism, payment processing                   |
-| 12 | **Fibonacci Using Memoization & Tabulation.py** | Dynamic Programming, recursion, memoization, tabulation |
-| 13 | **0-1 Knapsack Problem.py**                     | Dynamic Programming, memoization, tabulation            |
-| 14 | **Longest Common Subsequence (LCS).py**         | Dynamic Programming, string algorithms                  |
-| 15 | **Fibonacci / Algorithmic Optimization**        | Recursion, optimization, DP techniques                  |
+This repository contains my **Advanced Python Programming assignments and practical implementations** completed as part of the B.Tech Computer Science & Engineering curriculum at MIT ADT University, Pune.
 
-> **Note:** The repository will continue to grow as additional Semester 3 practicals and assignments are completed.
+It covers a wide range of Python concepts, from fundamental programming and Object-Oriented Programming (OOP) to decorators, design patterns, dynamic programming, file handling, multithreading, data analysis, and algorithmic problem-solving.
 
----
+The objective is to understand programming concepts through hands-on implementation and develop clean, structured, and reusable Python code.
 
-## 🧠 Concepts Covered
+## 📚 Assignments & Programs
 
-### 🐍 Python Fundamentals
+The repository currently includes the following implementations:
 
-* Functions
-* Arguments and return values
-* Default arguments
-* Keyword arguments
-* Variable-length arguments
-* Lists and dictionaries
-* User input
-* Menu-driven programs
+| # | Program | Concepts Covered |
+|---|---|---|
+| 01 | Functions | Functions, arguments, return values |
+| 02 | Report Generator | Classes, objects, report generation |
+| 03 | Library Management System | OOP, inheritance, composition |
+| 04 | Login Authentication | Authentication, dictionaries, validation |
+| 05 | Function Call Logger | Decorators, logging, wrapper functions |
+| 06 | Input Validation | Decorators, exception handling |
+| 07 | Function Call Counter | Decorators, execution tracking |
+| 08 | Factory Pattern Using FruitFactory | Factory Design Pattern, polymorphism |
+| 09 | Singleton Pattern Using a Printer Class | Singleton Design Pattern |
+| 10 | Observer Pattern Using Weather Station | Observer Design Pattern, notifications |
+| 11 | Payment Processing System | OOP, abstraction, polymorphism |
+| 12 | Fibonacci Using Memoization & Tabulation | Dynamic Programming |
+| 13 | 0-1 Knapsack Problem | Optimization, memoization, tabulation |
+| 14 | Longest Common Subsequence (LCS) | Dynamic Programming, strings |
+| 15 | Application Logging Exception Recording | Logging, exception handling |
+| 16 | Automatic Manual Garbage Collection | Memory management, `gc` module |
+| 17 | CSV to JSON Converter | File handling, CSV, JSON |
+| 18 | File Line Counter First Two Lines Extractor | File handling, text processing |
+| 19 | Regex Email Extractor | Regular Expressions, pattern matching |
+| 20 | Multithreading Program Concurrent Tasks | Threading, concurrent execution |
+| 21 | NumPy 1D Array Operations Broadcasting | NumPy, arrays, broadcasting |
+| 22 | Pandas Series Creation Filtering Statistics | Pandas, data manipulation |
+| 23 | Exploratory Data Analysis on Customer Churn Dataset | EDA, data analysis, visualization |
 
-### 🏗️ Object-Oriented Programming
+## 🧠 Key Concepts & Topics
 
-* Classes and Objects
-* Constructors
-* Inheritance
-* Encapsulation
-* Polymorphism
-* Abstraction
-* Composition
-* Class Methods
-* Static Methods
-* Magic Methods
+### 1. Python Fundamentals
+- Functions and arguments
+- Lists, dictionaries and data structures
+- User input and output
+- Modules and built-in libraries
+- File operations
 
-### 🎨 Design Patterns
+### 2. Object-Oriented Programming
+- Classes and Objects
+- Constructors
+- Inheritance and Encapsulation
+- Polymorphism and Abstraction
+- Composition
+- Class Methods and Static Methods
+- Magic Methods
 
-The repository currently includes practical implementations of:
+### 3. Decorators & Functional Programming
+- Function decorators
+- Wrapper functions
+- Function execution tracking
+- Logging and validation using decorators
 
-* **Factory Pattern**
-* **Singleton Pattern**
-* **Observer Pattern**
+### 4. Design Patterns
+Practical implementations of three major design patterns:
+- **Factory Pattern** — Object creation through a factory.
+- **Singleton Pattern** — Ensuring a single shared instance.
+- **Observer Pattern** — Event-based communication between objects.
 
-These programs demonstrate how common software design problems can be solved using reusable programming patterns.
+### 5. Data Structures & Algorithms
+- Recursion
+- Fibonacci sequence
+- Memoization and Tabulation
+- 0/1 Knapsack Problem
+- Longest Common Subsequence
+- Algorithm optimization
 
-### ⚡ Decorators
+### 6. Advanced Python Features
+- Exception handling
+- Application logging
+- Garbage collection
+- Regular Expressions
+- CSV and JSON processing
+- Multithreading
 
-* Function decorators
-* Wrapper functions
-* Function call logging
-* Function call counting
-* Input validation
+### 7. Data Analysis & Scientific Computing
+- NumPy arrays and broadcasting
+- Pandas Series
+- Filtering and statistical operations
+- Exploratory Data Analysis (EDA)
+- Customer churn data analysis
 
-### 🧩 Dynamic Programming
+## 🛠️ Technologies & Tools
 
-* Recursion
-* Memoization
-* Tabulation
-* Fibonacci sequence
-* 0/1 Knapsack
-* Longest Common Subsequence (LCS)
+| Technology | Purpose |
+|---|---|
+| Python 3.x | Primary programming language |
+| NumPy | Numerical computing and array operations |
+| Pandas | Data manipulation and analysis |
+| Matplotlib / Seaborn | Data visualization where used |
+| VS Code | Development environment |
+| Git & GitHub | Version control and code hosting |
 
-For example, the **0/1 Knapsack** implementation demonstrates both **top-down memoization** and **bottom-up tabulation**, while the Fibonacci program compares the two approaches.
+## ⚙️ Getting Started
 
----
+### Prerequisites
 
-## 🗂️ Repository Structure
+Make sure you have the following installed:
 
-```text
-SY-2_SEM-3_Advance-Python-Programming-Assignments/
-│
-├── 0-1 Knapsack Problem.py
-├── Factory Pattern Using FruitFactory.py
-├── Fibonacci Using Memoization & Tabulation.py
-├── Function Call Counter.py
-├── Function Call Logger.py
-├── Functions.py
-├── Input Validation.py
-├── Library Management System.py
-├── Login Authentication.py
-├── Longest Common Subsequence (LCS).py
-├── Observer Pattern Using Weather Station.py
-├── Payment Processing System.py
-├── Report Generator.py
-├── Singleton Pattern Using a Printer Class.py
-│
-└── README.md
-```
-
----
-
-## 🛠️ Technologies Used
-
-* **Python 3.x**
-* **Visual Studio Code**
-* **Git**
-* **GitHub**
-
----
-
-## ▶️ Getting Started
+- Python 3.x
+- pip (Python package manager)
+- Visual Studio Code or any Python-supported IDE
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/prashantVdubey/SY-2_SEM-3_Advance-Python-Programming-Assignments.git
+git clone https://github.com/prashantVdubey/SY-2_SEM-3_Advance-Python-Programming_Assignments.git
 ```
 
-### 2. Navigate to the Repository
+### 2. Navigate to the Project Directory
 
 ```bash
-cd SY-2_SEM-3_Advance-Python-Programming-Assignments
+cd SY-2_SEM-3_Advance-Python-Programming_Assignments
 ```
 
-### 3. Run a Program
+### 3. Install Required Libraries
+
+For programs involving data analysis:
+
+```bash
+pip install numpy pandas matplotlib seaborn
+```
+
+### 4. Execute a Program
+
+Run any Python file using:
 
 ```bash
 python "Program Name.py"
@@ -169,86 +159,87 @@ For example:
 python "Fibonacci Using Memoization & Tabulation.py"
 ```
 
-or:
+Or:
 
 ```bash
-python "0-1 Knapsack Problem.py"
+python "Library Management System.py"
 ```
 
----
+**Note:** Some programs may require additional input files or datasets. Make sure the required files are available in the appropriate directory before execution.
 
-## 📈 Repository Progress
+## 📂 Repository Structure
 
-| Status | Description                             |
-| ------ | --------------------------------------- |
-| ✅      | Repository created                      |
-| ✅      | Core Python programs completed          |
-| ✅      | OOP implementations added               |
-| ✅      | Decorator-based programs added          |
-| ✅      | Dynamic Programming programs added      |
-| ✅      | Design Pattern implementations added    |
-| 🔄     | More Semester 3 assignments being added |
-
----
+```text
+SY-2_SEM-3_Advance-Python-Programming_Assignments/
+│
+├── 0-1 Knapsack Problem.py
+├── Application Logging Exception Recording.py
+├── Automatic Manual Garbage Collection gc module.py
+├── CSV to JSON Converter.py
+├── Exploratory Data Analysis EDA on Customer Churn Dataset.py
+├── Factory Pattern Using FruitFactory.py
+├── Fibonacci Using Memoization & Tabulation.py
+├── File Line Counter First Two Lines Extractor.py
+├── Function Call Counter.py
+├── Function Call Logger.py
+├── Functions.py
+├── Input Validation.py
+├── Library Management System.py
+├── Login Authentication.py
+├── Longest Common Subsequence (LCS).py
+├── Multithreading Program Concurrent Tasks.py
+├── NumPy 1D Array Operations Broadcasting.py
+├── Observer Pattern Using Weather Station.py
+├── Pandas Series Creation Filtering Statistics.py
+├── Payment Processing System.py
+├── Regex Email Extractor.py
+├── Report Generator.py
+├── Singleton Pattern Using a Printer Class.py
+│
+└── README.md
+```
 
 ## 🎯 Learning Objectives
 
-Through these assignments, I aim to:
+Through these practical assignments, I aim to:
 
-* Strengthen my Python programming fundamentals
-* Develop a strong understanding of OOP
-* Learn and implement software design patterns
-* Understand decorators and function wrappers
-* Improve algorithmic problem-solving skills
-* Learn Dynamic Programming techniques
-* Practice writing reusable and structured code
-* Apply theoretical concepts to practical problems
-* Build a complete collection of Semester 3 Python practicals
+- Build a strong foundation in advanced Python programming.
+- Understand and implement Object-Oriented Programming principles.
+- Develop reusable code using decorators and design patterns.
+- Improve algorithmic thinking and problem-solving skills.
+- Understand memory management and concurrent programming.
+- Work with external libraries such as NumPy and Pandas.
+- Gain practical experience in data processing and analysis.
+- Translate theoretical programming concepts into working implementations.
 
----
+## 🚀 Repository Highlights
 
-## 🔮 Future Additions
-
-As the semester progresses, this repository may include programs related to:
-
-* File Handling
-* Advanced Exception Handling
-* Modules & Packages
-* Iterators & Generators
-* Regular Expressions
-* Multithreading
-* Database Connectivity
-* GUI Programming
-* Networking
-* API Integration
-* Automation
-* Data Processing
-* Mini Projects
-* Real-world Python Applications
-
----
+- 23 Python program files currently included.
+- Practical implementations of three design patterns.
+- Multiple Dynamic Programming problems.
+- Hands-on experience with file handling and exception management.
+- Introduction to multithreading and memory management.
+- Data analysis using NumPy and Pandas.
 
 ## 👨‍💻 Author
 
 **Prashant Dubey**
 
-🎓 B.Tech Computer Science & Engineering
-🏫 MIT ADT University, Pune
+B.Tech — Computer Science & Engineering  
+MIT ADT University, Pune
 
-### Connect with Me
-
-* GitHub: [@prashantVdubey](https://github.com/prashantVdubey)
-
----
+[![GitHub](https://img.shields.io/badge/GitHub-prashantVdubey-181717?style=for-the-badge&logo=github)](https://github.com/prashantVdubey)
 
 ## ⭐ Support
 
-If you find this repository useful for learning **Python, OOP, Design Patterns, or Dynamic Programming**, consider giving it a ⭐ on GitHub.
+If you find this repository useful for learning Python programming, feel free to ⭐ star the repository.
+
+Your support and feedback are appreciated!
 
 ---
 
-## 📜 License
-
-This repository is maintained for **educational and learning purposes** as part of my university coursework.
-
-© 2026 **Prashant Dubey**. All Rights Reserved.
+<p align="center">
+  <b>Built with Python 🐍 and a passion for learning.</b>
+  <br/>
+  © 2026 Prashant Dubey
+</p>
